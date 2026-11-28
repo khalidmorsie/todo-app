@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow | To-Do App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <header class="app-header">
+            <div>
+                <p class="subtitle">STAY ORGANIZED</p>
+                <h1>TaskFlow</h1>
+                <p class="description">
+                    Manage your tasks and get things done.
+                </p>
+            </div>
+
+            <div class="date" id="currentDate"></div>
+        </header>
+
+        <section class="task-summary">
+
+            <div class="summary-card">
+                <span id="totalTasks">0</span>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="summary-card">
+                <span id="completedTasks">0</span>
+                <p>Completed</p>
+            </div>
+
+            <div class="summary-card">
+                <span id="pendingTasks">0</span>
+                <p>Pending</p>
+            </div>
+
+        </section>
+
+        <section class="task-section">
+
+            <h2>My Tasks</h2>
+
+            <form class="task-form" id="taskForm">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What needs to be done?"
+                    autocomplete="off"
+                >
+
+                <button type="submit">Add Task</button>
+
+            </form>
+
+            <div class="task-filters">
+
+                <button class="filter-btn active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-btn" data-filter="pending">
+                    Pending
+                </button>
+
+                <button class="filter-btn" data-filter="completed">
+                    Completed
+                </button>
+
+            </div>
+
+            <ul class="task-list" id="taskList">
+                <!-- Tasks will appear here -->
+            </ul>
+
+        </section>
+
+        <footer class="app-footer">
+            <p>Made with focus and consistency.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
